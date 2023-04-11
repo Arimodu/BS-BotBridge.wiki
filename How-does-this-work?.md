@@ -1,0 +1,2 @@
+### How does this work?
+You can think of this as a modding framework inside a modding framework. This module handles the connecting between streamer.bot and Beat Saber. It also handles module inicialization. Modules then implement the IModule interface and talk to Streamer.bot via that.
